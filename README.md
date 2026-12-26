@@ -1,5 +1,7 @@
 # PrintAudit Lite — Zero-Dependency STL Watertight & Bambu Lab Bed-Fit CLI
 
+![PrintAudit & BambuPlate Pro Dashboard](https://sarkstein-afk.github.io/xuanchuang-3d-studio/assets/sku04_hero.jpg)
+
 Check any binary or ASCII `.STL` file for open holes (`boundary_edges`), non-manifold edges, exact volume (`cm³`), and **Bambu Lab A1 Mini (180³) / X1C / P1S / A1 (256³)** build-plate fit using **pure Python 3 standard library** (zero `pip install` needed!).
 
 ## Quick Start
